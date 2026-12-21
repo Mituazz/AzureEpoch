@@ -28,11 +28,13 @@ coverage/
 # Public documentation allowlist; planning and working notes stay local
 /*.md
 !/README.md
+!/AZUREEPOCH.md
 !/README.zh-CN.md
 !/CONTRIBUTING.md
 !/THIRD_PARTY_NOTICES.md
 /docs/*
 !/docs/assets/
+!/docs/core-team.md
 !/docs/cli.md
 !/docs/cli.zh-CN.md
 

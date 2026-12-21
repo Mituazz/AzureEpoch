@@ -1,10 +1,10 @@
 name: Bug report / 问题反馈
-description: Report a reproducible issue with AgentFlow.
+description: Report a reproducible issue with AzureEpoch.
 body:
   - type: input
     id: version
     attributes:
-      label: AgentFlow version / 应用版本
+      label: AzureEpoch version / 应用版本
       placeholder: 0.1.0
     validations:
       required: true
